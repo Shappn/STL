@@ -1,0 +1,22 @@
+#compiler output
+.exe
+.obj
+.gch
+.pch
+.d
+.o
+
+#Linked binaries & libraries
+.out
+.app
+.o
+.a
+
+#debug
+.pbd
+.ilk
+
+#vscode
+.vscode/
+.idea/
+
